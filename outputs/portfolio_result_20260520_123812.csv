@@ -1,0 +1,8 @@
+Stock,Price,Quantity,Investment Value
+AAPL,195.50,1.00,195.50
+MSFT,420.25,0.00,0.00
+GOOGL,172.80,0.00,0.00
+AMZN,185.30,0.00,0.00
+TSLA,175.75,0.00,0.00
+
+Total Investment Value,,,195.50
